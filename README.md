@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4726](https://img.shields.io/badge/unsolved--science-PR%20%234726-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4726)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization for `arXiv:2109.11299` (*On some open problems concerning strong d-spaces and super H-sober spaces*, `FORM-21081`):
 
