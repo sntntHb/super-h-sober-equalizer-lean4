@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Proposition 4.7 and Unconditional Resolution of Question 1.5 in arXiv:2109.11299",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization for arXiv:2109.11299 (On some open problems concerning strong d-spaces and super H-sober spaces, FORM-21081):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2109.11299",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
