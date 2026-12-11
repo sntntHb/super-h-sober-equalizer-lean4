@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4726](https://img.shields.io/badge/unsolved--science-PR%20%234726-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4726)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990804.svg)](https://doi.org/10.5281/zenodo.24990804)
+[![Verify Lean 4](https://github.com/sntntHb/super-h-sober-equalizer-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/super-h-sober-equalizer-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization for `arXiv:2109.11299` (*On some open problems concerning strong d-spaces and super H-sober spaces*, `FORM-21081`):
 
